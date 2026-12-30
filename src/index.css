@@ -1,0 +1,234 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-silk-light: #F9F4EE;
+    --bg-champagne: #F3E9DF;
+    --bg-sand-arch: #E5D5C4;
+    --bg-sand-deep: #D5BEA6;
+    --ink-espresso: #1E1916;
+    --ink-umber: #574B43;
+    --ink-muted: #7A6B60;
+    --accent-brass: #B89470;
+    --accent-gold-light: #D4B492;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-champagne);
+    color: var(--ink-espresso);
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1, h2, h3, .font-serif-editorial {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+/* Refractive Organic Frosted Glass Surfaces */
+.glass-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.62) 0%,
+    rgba(255, 255, 255, 0.34) 55%,
+    rgba(248, 239, 229, 0.42) 100%
+  );
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 22px 54px -18px rgba(78, 55, 36, 0.13),
+    0 4px 16px -4px rgba(78, 55, 36, 0.05),
+    inset 0 1.5px 0 0 rgba(255, 255, 255, 0.94),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.45);
+}
+
+.glass-panel-strong {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(255, 255, 255, 0.56) 60%,
+    rgba(249, 241, 232, 0.68) 100%
+  );
+  backdrop-filter: blur(28px) saturate(150%);
+  -webkit-backdrop-filter: blur(28px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 28px 68px -20px rgba(68, 47, 29, 0.16),
+    0 8px 22px -8px rgba(68, 47, 29, 0.07),
+    inset 0 1.5px 0 0 rgba(255, 255, 255, 0.98);
+}
+
+/* Translucent Novara Master Console Shell (lets architectural arches glow softly behind) */
+.glass-novara-shell {
+  background: linear-gradient(
+    150deg,
+    rgba(255, 255, 255, 0.62) 0%,
+    rgba(250, 243, 235, 0.46) 52%,
+    rgba(255, 255, 255, 0.58) 100%
+  );
+  backdrop-filter: blur(30px) saturate(155%);
+  -webkit-backdrop-filter: blur(30px) saturate(155%);
+  border: 1.5px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 40px 100px -28px rgba(58, 39, 22, 0.24),
+    0 12px 30px -10px rgba(58, 39, 22, 0.08),
+    inset 0 2px 1px 0 rgba(255, 255, 255, 0.95),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.55);
+}
+
+.glass-pill {
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.64) 0%,
+    rgba(255, 255, 255, 0.38) 100%
+  );
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow:
+    0 8px 22px -8px rgba(84, 61, 42, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+/* Multi-layered Sunlit Silk Drapery Canvas */
+.silk-canvas-bg {
+  background:
+    radial-gradient(1200px 720px at 12% 8%, rgba(255, 253, 250, 0.9) 0%, transparent 64%),
+    radial-gradient(960px 680px at 86% 20%, rgba(222, 199, 174, 0.62) 0%, transparent 68%),
+    radial-gradient(1100px 800px at 48% 54%, rgba(255, 250, 244, 0.72) 0%, transparent 72%),
+    radial-gradient(900px 620px at 82% 82%, rgba(219, 195, 170, 0.5) 0%, transparent 68%),
+    linear-gradient(180deg, #F8F2EB 0%, #F1E5D8 42%, #EADAC8 78%, #E4D2BE 100%);
+}
+
+/* Whisper-subtle Woven Textile Micro-Grain Overlay */
+.silk-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.032'/%3E%3C/svg%3E");
+}
+
+/* Architectural Fluted Column Texture (Hero Right) */
+.fluted-relief {
+  background-image: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.48) 0px,
+    rgba(255, 255, 255, 0.06) 10px,
+    rgba(184, 148, 112, 0.16) 18px,
+    rgba(255, 255, 255, 0.48) 24px
+  );
+}
+
+/* Woven Fabric Swatch Textures */
+.swatch-weave {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(255, 255, 255, 0.14) 0px,
+    rgba(255, 255, 255, 0.14) 1.5px,
+    transparent 1.5px,
+    transparent 3.5px
+  );
+}
+
+/* Smooth Editorial Selvedge Marquee */
+@keyframes selvedge-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-selvedge-marquee {
+  display: flex;
+  width: max-content;
+  animation: selvedge-marquee 38s linear infinite;
+}
+
+.animate-selvedge-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-selvedge-marquee {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Custom Subtle Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFE3D5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9B29B;
+  border-radius: 999px;
+  border: 2px solid #EFE3D5;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A98E73;
+}
+
+/* ============================================================================
+   PRINT / PDF SPEC SHEET (Polos, Latar Putih Bersih #FFFFFF, Tanpa Shading)
+   ============================================================================ */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    -webkit-print-color-adjust: economy;
+    print-color-adjust: economy;
+  }
+
+  .silk-canvas-bg,
+  .silk-grain-overlay {
+    background: #ffffff !important;
+    background-image: none !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-spec-sheet {
+    display: block !important;
+    position: static !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .print-spec-sheet table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .print-spec-sheet th,
+  .print-spec-sheet td {
+    border: 1px solid #333333 !important;
+    background: #ffffff !important;
+    padding: 5px 8px;
+    text-align: left;
+  }
+}
